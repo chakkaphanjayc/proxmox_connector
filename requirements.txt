@@ -1,0 +1,2 @@
+paramiko>=3.5,<4
+tkinterdnd2>=0.4
